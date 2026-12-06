@@ -114,10 +114,9 @@ Co-authored research on AI-powered exercise pose analysis, correction and person
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmanKokate29&show_icons=true&theme=default" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanKokate29&layout=compact&theme=default" height="165" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=AmanKokate29" height="165" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=AmanKokate29&layout=compact" height="165" alt="Top Languages" />
 </p>
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmanKokate29&theme=default" height="165" alt="GitHub Streak" />
 </p>
