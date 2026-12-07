@@ -111,12 +111,6 @@ Co-authored research on AI-powered exercise pose analysis, correction and person
 [Read Published Research →](https://matjournals.net/engineering/index.php/JIBDSN/article/view/2901)
 
 ---
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmanKokate29&theme=default" height="165" alt="GitHub Streak" />
-</p>
-
----
 
 ## 🤝 Connect With Me
 
